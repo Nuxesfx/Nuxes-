@@ -1,0 +1,62 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXUS AI Dashboard</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d19;color:#eef3ff;font-family:Arial,sans-serif;padding:18px}
+header{display:flex;justify-content:space-between;align-items:center}
+h1{color:#60a5fa;letter-spacing:3px}
+.panel{background:#121c30;border:1px solid #263957;border-radius:14px;padding:16px;margin:14px 0}
+.market{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #263957}
+.muted{color:#9aabc5;font-size:13px}
+.status{color:#fbbf24}
+button{width:100%;padding:14px;border:0;border-radius:10px;font-weight:bold;margin-top:10px}
+.stop{background:#991b1b;color:white}
+.safe{background:#1d4ed8;color:white}
+.value{font-size:23px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<div><h1>NEXUS</h1><div class="muted">AI TRADING CONTROL</div></div>
+<div class="status">● DEMO PREVIEW</div>
+</header>
+
+<div class="panel">
+<h3>Connection status</h3>
+<div class="value status" id="connection">Not connected</div>
+<div class="muted">MT5 account connection is not configured.</div>
+</div>
+
+<div class="panel">
+<h3>Market watch</h3>
+<div class="market"><span>EURUSD</span><span class="muted">Waiting for data</span></div>
+<div class="market"><span>GBPUSD</span><span class="muted">Waiting for data</span></div>
+<div class="market"><span>XAUUSD</span><span class="muted">Waiting for data</span></div>
+<div class="market"><span>BTCUSD</span><span class="muted">Waiting for data</span></div>
+</div>
+
+<div class="panel">
+<h3>Risk management</h3>
+<div class="market"><span>Risk per trade</span><b>0.25%</b></div>
+<div class="market"><span>Daily loss limit</span><b>1%</b></div>
+<div class="market"><span>Maximum positions</span><b>2</b></div>
+<div class="market"><span>Strategy</span><b>Adaptive</b></div>
+</div>
+
+<div class="panel">
+<h3>Trading status</h3>
+<div class="value" style="color:#4ade80">Trading disabled</div>
+<p class="muted">This dashboard is a visual prototype. It does not send orders or connect to a broker.</p>
+<button class="stop" onclick="alert('Safety confirmed: no trading orders can be sent from this prototype.')">EMERGENCY STOP — PREVIEW</button>
+</div>
+
+<footer class="muted" style="text-align:center;padding:20px">
+NEXUS AI · Development version 1.0
+</footer>
+</body>
+</html>
